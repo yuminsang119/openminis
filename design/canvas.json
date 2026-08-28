@@ -1,0 +1,12 @@
+{
+  "artboards": [
+    { "file": "Sessions.dc.html", "x": 0, "y": 0, "w": 390, "h": 844, "title": "Sessions" },
+    { "file": "Main.dc.html", "x": 490, "y": 0, "w": 390, "h": 844, "title": "Chat — Light" },
+    { "file": "ChatDark.dc.html", "x": 980, "y": 0, "w": 390, "h": 844, "title": "Chat — Dark" },
+    { "file": "Settings.dc.html", "x": 1470, "y": 0, "w": 390, "h": 844, "title": "Settings" }
+  ],
+  "annotations": [
+    { "id": "token-note", "x": 0, "y": -170, "w": 420, "text": "OpenMinis app tokens (from Theme.kt / ChatColors.kt):\nteal #2E8B8B · FAB beige #B7AF96 · grouped bg #F2F2F7\nuser bubble r18 / 16.5px · composer buttons 38px circles\ndark: bg #000, user bubble #2F3A5C, input #2C2C30" }
+  ],
+  "launch": { "view": "canvas" }
+}
