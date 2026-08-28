@@ -1,0 +1,14 @@
+{
+  "artboards": [
+    { "file": "Main.dc.html", "x": 0, "y": 0, "w": 390, "h": 844, "title": "홈" },
+    { "file": "Alerts.dc.html", "x": 490, "y": 0, "w": 390, "h": 844, "title": "재난알림" },
+    { "file": "Shelter.dc.html", "x": 980, "y": 0, "w": 390, "h": 844, "title": "대피소" },
+    { "file": "Guide.dc.html", "x": 1470, "y": 0, "w": 390, "h": 844, "title": "행동요령 상세" },
+    { "file": "DirectionB.dc.html", "x": 1990, "y": 0, "w": 390, "h": 844, "title": "대안 — 긴급 모드" }
+  ],
+  "annotations": [
+    { "id": "direction-note", "x": 0, "y": -180, "w": 480, "text": "시민안전알리미 — 신뢰 블루 시안\n딥블루 #1E5AA8 · 재난문자 등급색: 위급 #D6403A / 긴급 #E8730C / 안내 #1E5AA8\n대피소 그린 #1F9D55 · 배경 #F7F8FA · Noto Sans KR · 카드 r14\n지역·시각·문안은 샘플 데이터입니다." },
+    { "id": "alt-note", "x": 1990, "y": -120, "w": 380, "text": "대안 시안(저해상 스케치): 위급재난 수신 시 자동 전환되는 고대비 긴급 모드. 채택 시 상세 전개 가능." }
+  ],
+  "launch": { "view": "canvas" }
+}

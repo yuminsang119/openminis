@@ -1,0 +1,74 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&amp;display=swap">
+  <style>
+    body { margin: 0; font-family: "Noto Sans KR", -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; }
+    a { color: #8FB8E8; } a:hover { color: #B4D0F0; }
+  </style>
+</helmet>
+<div style="width: 390px; height: 844px; background: #0C1220; display: flex; flex-direction: column; overflow: hidden; color: #FFFFFF;">
+
+  <div style="height: 54px; flex-shrink: 0;"></div>
+
+  <div style="display: flex; align-items: center; padding: 6px 20px 14px 20px;">
+    <div style="font-size: 15px; font-weight: 700; color: rgba(255,255,255,0.65);">대전광역시 서구</div>
+    <div style="flex-grow: 1;"></div>
+    <div style="border: 1.5px dashed rgba(255,255,255,0.35); border-radius: 10px; padding: 6px 12px; font-size: 12px; color: rgba(255,255,255,0.65);">긴급 모드</div>
+  </div>
+
+  <div style="display: flex; flex-direction: column; gap: 14px; padding: 0 20px; flex-grow: 1;">
+
+    <div style="background: #D6403A; border-radius: 18px; padding: 22px 20px; display: flex; flex-direction: column; gap: 8px;">
+      <div style="font-size: 13px; font-weight: 700; color: rgba(255,255,255,0.85);">위급재난문자 · 15:40</div>
+      <div style="font-size: 26px; font-weight: 900; line-height: 1.3;">산사태 경보<br>즉시 대피하세요</div>
+      <div style="font-size: 14px; line-height: 1.5; color: rgba(255,255,255,0.9);">기장동 일원 · 마을회관으로 이동</div>
+    </div>
+
+    <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px;">
+      <div style="border: 1.5px dashed rgba(255,255,255,0.35); border-radius: 16px; padding: 20px 14px; display: flex; flex-direction: column; align-items: center; gap: 8px;">
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 4l9 6.5"></path><path d="M5.5 9.5V20h13V9.5"></path></svg>
+        <div style="font-size: 16px; font-weight: 700;">가까운 대피소</div>
+        <div style="font-size: 12.5px; color: rgba(255,255,255,0.6);">도보 5분 · 350m</div>
+      </div>
+      <div style="border: 1.5px dashed rgba(255,255,255,0.35); border-radius: 16px; padding: 20px 14px; display: flex; flex-direction: column; align-items: center; gap: 8px;">
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 3.5h3l1.5 4-2 1.5a12 12 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.5 5.7a2 2 0 0 1 2-2.2z"></path></svg>
+        <div style="font-size: 16px; font-weight: 700;">119 신고</div>
+        <div style="font-size: 12.5px; color: rgba(255,255,255,0.6);">한 번에 연결</div>
+      </div>
+    </div>
+
+    <div style="border: 1.5px dashed rgba(255,255,255,0.35); border-radius: 16px; padding: 16px; display: flex; flex-direction: column; gap: 10px;">
+      <div style="font-size: 14px; font-weight: 700; color: rgba(255,255,255,0.85);">지금 할 일</div>
+      <div style="display: flex; align-items: center; gap: 10px;">
+        <div style="width: 22px; height: 22px; border-radius: 50%; border: 2px solid rgba(255,255,255,0.5); flex-shrink: 0;"></div>
+        <div style="font-size: 15px; color: rgba(255,255,255,0.85);">전기 차단기 내리기</div>
+      </div>
+      <div style="display: flex; align-items: center; gap: 10px;">
+        <div style="width: 22px; height: 22px; border-radius: 50%; border: 2px solid rgba(255,255,255,0.5); flex-shrink: 0;"></div>
+        <div style="font-size: 15px; color: rgba(255,255,255,0.85);">가스 밸브 잠그기</div>
+      </div>
+      <div style="display: flex; align-items: center; gap: 10px;">
+        <div style="width: 22px; height: 22px; border-radius: 50%; border: 2px solid rgba(255,255,255,0.5); flex-shrink: 0;"></div>
+        <div style="font-size: 15px; color: rgba(255,255,255,0.85);">이웃에게 대피 알리기</div>
+      </div>
+    </div>
+
+    <div style="font-size: 12.5px; line-height: 1.6; color: rgba(255,255,255,0.45); padding: 4px 2px;">대안 시안 — 위급재난 수신 시 앱이 자동 전환되는 고대비 긴급 모드. 큰 글자·단순한 선택지·야간 가독성 우선. 평상시 화면은 라이트 시안(왼쪽)을 유지.</div>
+  </div>
+
+  <div style="flex-shrink: 0; padding: 12px 20px 28px 20px;">
+    <div style="background: #FFFFFF; border-radius: 16px; padding: 17px; display: flex; align-items: center; justify-content: center;">
+      <div style="font-size: 17px; font-weight: 900; color: #0C1220;">대피소 길안내 시작</div>
+    </div>
+  </div>
+</div>
+</x-dc>
+</body>
+</html>
