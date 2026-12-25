@@ -1,0 +1,8 @@
+# Honored by ripgrep (and tools built on it, e.g. coding agents' grep/glob).
+# Skip vendored third-party sources and build output so searches don't
+# scan thousands of files that are never edited here.
+deps/lame-3.100/
+deps/lame-build/
+deps/talloc/
+deps/ish/
+deps/proot/
