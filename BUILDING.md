@@ -25,6 +25,14 @@ cd OpenMinis
 git submodule update --init --recursive
 ```
 
+For CI jobs and coding agents that only need a working tree (not history), a
+shallow clone transfers and stores far less:
+
+```sh
+git clone --depth 1 --recurse-submodules --shallow-submodules \
+  https://github.com/OpenMinis/OpenMinis.git
+```
+
 | Submodule | Repository | Used by |
 |---|---|---|
 | `deps/ish` | [OpenMinis/ish-arm64](https://github.com/OpenMinis/ish-arm64) | iOS sandbox kernel |
